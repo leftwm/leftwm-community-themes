@@ -22,13 +22,6 @@ version = "1.0.0"
 leftwm_versions = ">0.2.7"
 
 [[theme]]
-name = "Blue Coffee"
-repository = "https://github.com/Qwart376/Blue-Coffee/"
-commit = "*"
-version = "0.0.1"
-leftwm_versions = "<0.3.0"
-
-[[theme]]
 name = "Bumblebee"
 repository = "https://github.com/mfdorst/leftwm-bumblebee/"
 commit = "*"
@@ -78,13 +71,6 @@ version = "0.0.3"
 leftwm_versions = "^0.3.0"
 
 [[theme]]
-name = "Epitaph"
-repository = "https://github.com/VentGrey/Epitaph"
-commit = "*"
-version = "0.0.2"
-leftwm_versions = "*"
-
-[[theme]]
 name = "Flamingo"
 repository = "https://github.com/necaris/leftwm-theme-flamingo"
 commit = "*"
@@ -104,13 +90,6 @@ repository = "https://github.com/taylor85345/leftwm-theme-garden"
 commit = "*"
 version = "0.0.4"
 leftwm_versions = ">0.2.7"
-
-[[theme]]
-name = "Ground Zero"
-repository = "https://github.com/Qwart376/Ground-Zero/"
-commit = "*"
-version = "0.0.1"
-leftwm_versions = "<0.3.0"
 
 [[theme]]
 name = "minimal-solarized"
@@ -146,13 +125,6 @@ repository = "https://github.com/seabassapologist/leftwm-theme-plan9"
 commit = "*"
 version = "0.1.0"
 leftwm_versions = "^0.3.0"
-
-[[theme]]
-name = "Red Moon"
-repository = "https://github.com/Qwart376/Red-Moon"
-commit = "*"
-version = "0.0.1"
-leftwm_versions = "<0.3.0"
 
 [[theme]]
 name = "Serika"
@@ -207,13 +179,6 @@ leftwm_versions = "<0.3.0"
 [[theme]]
 name = "Zexanima"
 repository = "https://github.com/calebgasser/zexanima-leftwm-theme/"
-commit = "*"
-version = "0.0.1"
-leftwm_versions = ">0.3.0"
-
-[[theme]]
-name = "Blood-Moon"
-repository = "https://github.com/zawesomekid/Blood-Moon-leftwm-theme"
 commit = "*"
 version = "0.0.1"
 leftwm_versions = ">0.3.0"
