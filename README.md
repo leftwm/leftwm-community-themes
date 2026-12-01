@@ -29,14 +29,6 @@ Screenshots of the themes currently available:
 ![Ascent-0](.screenshots/ascent-0.png)
 ![Ascent-1](.screenshots/ascent-1.png)
 
-### Blood Moon 
-![Leftwm_1](https://user-images.githubusercontent.com/116481678/197885831-743998ed-7df7-4a7a-bbde-9ed4c5ef3a1e.png)
-![Leftwm_2](https://user-images.githubusercontent.com/116481678/197885834-e21cc9ad-9c31-4b53-bf99-62048af33587.png)
-
-### Blue Coffee
-
-![Blue Coffee](.screenshots/bc.png)
-
 ### Bumblebee
 
 ![Bumblebee](.screenshots/Bumblebee.png)
@@ -55,6 +47,7 @@ Screenshots of the themes currently available:
 ![Dementive2](.screenshots/dementive-1.png)
 
 ### Desire
+
 ![Desire](https://github.com/copypasteonly/Desire/blob/master/preview.png)
 
 ### Doublebar
@@ -64,10 +57,6 @@ Screenshots of the themes currently available:
 ### Dracula
 
 ![Dracula](.screenshots/dracula.png)
-
-### Epitaph
-
-![Epitaph](.screenshots/Epitaph.png)
 
 ### Flamingo
 
@@ -114,10 +103,6 @@ Screenshots of the themes currently available:
 
 ![Plan9](.screenshots/plan9.png)
 
-### Red Moon
-
-![Red Moon](.screenshots/rm.png)
-
 ### Serika
 
 ![Serika-1](.screenshots/serika_1.png)
@@ -148,10 +133,32 @@ Screenshots of the themes currently available:
 ![Windows XP](.screenshots/xp.png)
 
 ### Zexanima
+
 ![Zexanima](.screenshots/zexanima-theme-screenshot.png)
 
+## MIA Themes
 
-## LICENSE
+Those themes were once part of the collection.
+Here they stay to be remembered.
+
+### Blood Moon
+
+![Leftwm_1](https://user-images.githubusercontent.com/116481678/197885831-743998ed-7df7-4a7a-bbde-9ed4c5ef3a1e.png)
+![Leftwm_2](https://user-images.githubusercontent.com/116481678/197885834-e21cc9ad-9c31-4b53-bf99-62048af33587.png)
+
+### Blue Coffee
+
+![Blue Coffee](.screenshots/bc.png)
+
+### Red Moon
+
+![Red Moon](.screenshots/rm.png)
+
+### Epitaph
+
+![Epitaph](.screenshots/Epitaph.png)
+
+# LICENSE
 
 This project is licensed under the BSD 3-Clause License.
 Unless you explicitly state otherwise, any contribution intentionally submitted for inclusion in LeftWM by you, shall be licensed as BSD 3-Clause License, without any additional terms or conditions.
