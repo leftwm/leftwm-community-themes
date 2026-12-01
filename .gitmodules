@@ -4,9 +4,6 @@
 [submodule "ascent"]
 	path = ascent
 	url = https://gitlab.com/mWalrus/ascent
-[submodule "Blue Coffee"]
-	path = Blue Coffee
-	url = https://github.com/Qwart376/Blue-Coffee
 [submodule "Bumblebee"]
 	path = Bumblebee
 	url = https://github.com/mfdorst/leftwm-bumblebee/
@@ -29,9 +26,6 @@
 [submodule "dracula-rounded"]
 	path = dracula-rounded
 	url = https://github.com/AethanFoot/leftwm-theme-dracula-rounded
-[submodule "epitaph"]
-	path = epitaph
-	url = https://github.com/VentGrey/Epitaph
 [submodule "Flamingo"]
 	path = Flamingo
 	url = https://github.com/necaris/leftwm-theme-flamingo
@@ -39,9 +33,6 @@
 	path = forest
 	url = https://github.com/lex148/forest.git
 	branch = master
-[submodule "Ground Zero"]
-	path = Ground Zero
-	url = https://github.com/Qwart376/Ground-Zero
 [submodule "leftwm-sunflower"]
 	path = leftwm-sunflower
 	url = https://github.com/mautamu/leftwm-sunflower/
@@ -69,9 +60,6 @@
 [submodule "orangeforest"]
 	path = orangeforest
 	url = https://github.com/PVautour/leftwm-theme-orange-forest.git
-[submodule "Red Moon"]
-	path = Red Moon
-	url = https://github.com/Qwart376/Red-Moon
 [submodule "soothe"]
 	path = soothe
 	url = https://github.com/b4skyx/leftwm-soothe.git
@@ -93,9 +81,6 @@
 [submodule "zexanima-leftwm-theme"]
 	path = zexanima-leftwm-theme
 	url = https://github.com/calebgasser/zexanima-leftwm-theme.git
-[submodule "Blood-Moon-leftwm-theme"]
-	path = Blood-Moon-leftwm-theme
-	url = https://github.com/zawesomekid/Blood-Moon-leftwm-theme
 [submodule "LateNight"]
 	path = LateNight
 	url = https://github.com/JacoMalan1/LateNight
