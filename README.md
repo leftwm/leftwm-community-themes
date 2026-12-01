@@ -69,11 +69,7 @@ Screenshots of the themes currently available:
 
 ### Garden
 
-![Ground Zero](.screenshots/garden.png)
-
-### Ground Zero
-
-![Ground Zero](.screenshots/gz.png)
+![Garden](.screenshots/garden.png)
 
 ### Late Night
 
@@ -153,6 +149,10 @@ Here they stay to be remembered.
 ### Red Moon
 
 ![Red Moon](.screenshots/rm.png)
+
+### Ground Zero
+
+![Ground Zero](.screenshots/gz.png)
 
 ### Epitaph
 
